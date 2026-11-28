@@ -168,7 +168,7 @@ p {
 
 /* Main content wrapper: centred, max 1260px, gutters shrink on small screens. */
 .container-xl {
-  width: min(1260px, calc(100% - 48px));
+  width: min(1260px, calc(100% - 64px));
   margin: 0 auto;
 }
 
@@ -2464,14 +2464,14 @@ html[lang="ar"] .fleet-page-intro .page-intro-inner h1 {
 /* Quote card details: label, quote mark, text, divider and signature. */
 .about-note-label {
   color: #5F6F99;
-  font-size: 15px;
+  font-size: 20px;
   font-weight: 800;
 }
 
 .about-note-heading-line {
   display: block;
   width: 34px;
-  height: 2px;
+  height: 3px;
   border-radius: 5px;
   background: var(--accent-orange);
 }
@@ -2619,7 +2619,7 @@ html[lang="ar"] .fleet-page-intro .page-intro-inner h1 {
   gap: 10px;
   margin-bottom: 22px;
   color: var(--accent-orange);
-  font-size: 11px;
+  font-size: 20px;
   font-weight: 800;
   letter-spacing: 0.13em;
 }

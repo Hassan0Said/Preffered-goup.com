@@ -114,9 +114,6 @@ export function About() {
                 <span className="about-note-heading-line" />
               </div>
 
-              {/* Quote Mark */}
-              <span className="large-mark">“</span>
-
               {/* Brand Quote */}
               <p className="about-note-quote">
                 {isArabic ? (
