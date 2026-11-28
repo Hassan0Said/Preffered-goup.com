@@ -132,14 +132,16 @@ export function Header() {
     };
   }, [open]);
 
-  const hasHero = [
-    '/',
-    '/fleet',
-    '/about',
-    '/contact',
-    '/trips',
-    '/clients',
-  ].includes(location.pathname);
+  const hasHero =
+    [
+      '/',
+      '/fleet',
+      '/about',
+      '/contact',
+      '/trips',
+      '/clients',
+    ].includes(location.pathname) ||
+    !navItems.some(([path]) => path === location.pathname);
 
   const isOverHero = hasHero && !scrolled && !open;
   const navDir = lang === 'ar' ? 'rtl' : 'ltr';
